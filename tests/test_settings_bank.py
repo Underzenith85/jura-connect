@@ -102,7 +102,7 @@ def test_settings_bank_argument_list_is_boilerplate_not_per_machine() -> None:
             mismatched.append(profile.code)
     assert "EF1096" in mismatched
     assert "EF1091" not in mismatched
-    assert len(mismatched) == 16
+    assert len(mismatched) == 15
 
 
 # --------------------------------------------------------------------- #

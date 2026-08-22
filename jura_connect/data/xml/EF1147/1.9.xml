@@ -1,4 +1,4 @@
-<?xml version="2.0" encoding="UTF-8" standalone="yes" ?>
+<?xml version="1.2" encoding="UTF-8" standalone="yes" ?>
 <JOE Version="2" Group="EF1147" dated="27.02.2026" xmlns="http://www.top-tronic.com" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.top-tronic.com/ joe_control.xsd">
     <PRODUCTS>
         <TOTALCOUNTER Code="00" Name="Total Products" Text="29" PosCSV="1"/>
@@ -405,7 +405,7 @@
                 <ITEM Name="High" Value="02" Text="32"/>
             </TEMPERATURE>
         </PRODUCT>
-        <PRODUCT Code="37" Name="XL Latte Macchiato" Text="13" P_Kind="CM" DoubleProduct="false" PictureIdle="XL_latte_macchiato_long_1.png" PictureProgress="XL_latte_macchiato_long_1_" PieChart="M" PosIdle="17" PosRondel="17" PosCSV="18" ProductSettings="false">
+        <PRODUCT Code="37" Name="XL Latte Macchiato" Text="459" P_Kind="CM" DoubleProduct="false" PictureIdle="xl_latte_macchiato_1.png" PictureProgress="xl_latte_macchiato_1_" PieChart="M" PosIdle="17" PosRondel="17" PosCSV="18" ProductSettings="false">
             <PRESELECTION double="00" powder="false" coldbrew="true"/>
             <COFFEE_STRENGTH Text="93" Argument="F3" Default="08">
                 <ITEM Name="1" Value="01" Text="272"/>
@@ -426,7 +426,7 @@
                 <ITEM Name="25_75" Value="03" Text="82"/>
                 <ITEM Name="0_100" Value="04" Text="83"/>
             </GRINDER_RATIO>
-            <WATER_AMOUNT Text="94" Argument="F4" Value="80" Min="25" Max="240" Step="5" ProgressAdjust="37" PictureProgressFrom="20" PictureProgressTo="30"/>
+            <WATER_AMOUNT Text="94" Argument="F4" Value="80" Min="25" Max="240" Step="5" ProgressAdjust="37" PictureProgressFrom="20" PictureProgressTo="27"/>
             <TEMPERATURE Argument="F7" Text="95" Default="02" >
                 <ITEM Name="Low" Value="00" Text="30"/>
                 <ITEM Name="Normal" Value="01" Text="31"/>
@@ -438,7 +438,7 @@
             <MILK_TEMP Text="99" Argument="F14_2" Value="2" Min="1" Max="3" Step="1"/>
             <MILK_BREAK Text="101" Argument="F11" Value="20" Min="0" Max="60" Step="1" TextUnit="282"/>
         </PRODUCT>
-        <PRODUCT Code="32" Name="XL Lungo" Text="74" P_Kind="C" DoubleProduct="false" PictureIdle="lungo_barista_1.png" PictureProgress="lungo_barista_1_" PieChart="C" PosIdle="118" PosRondel="18" PosCSV="19" ProductSettings="false">
+        <PRODUCT Code="32" Name="XL Lungo" Text="460" P_Kind="C" DoubleProduct="false" PictureIdle="lungo_barista_1.png" PictureProgress="lungo_barista_1_" PieChart="C" PosIdle="18" PosRondel="18" PosCSV="19" ProductSettings="false">
             <PRESELECTION double="39" powder="false" coldbrew="true"/>
             <COFFEE_STRENGTH Text="93" Argument="F3" Default="05">
                 <ITEM Name="1" Value="01" Text="272"/>
@@ -655,6 +655,10 @@
     </PROCESSES>
     <MACHINESETTINGS Productprogramming="false">
         <BANK Name="Setting" Command="@TM:00,FC" CommandArgument="02080913" />
+        <SWITCH Name="Units" Pos="2" P_Argument="08" Text="4" Default="0">
+            <ITEM Name="ML" Text="6" Value="00"/>
+            <ITEM Name="OZ" Text="7" Value="01"/>
+        </SWITCH>
         <SLIDER Name="Hardness" SliderType="StepSlider" Pos="1" P_Argument="02" Text="2" Default="16" Min="1" Max="30" Step="1" TextUnit="5" Mask="FF"/>
         <SLIDER Name="AutoOFF" SliderType="ItemSlider" Pos="2" P_Argument="13" Text="1" Default="1E">
             <ITEM Name="15min" Text="256" Value="0F"/>

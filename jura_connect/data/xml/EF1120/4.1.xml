@@ -1,15 +1,11 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
-<JOE Version="2" Group="EF1119" dated="25.11.2025"
+<JOE Version="2" Group="EF1120" dated="12.03.2024"
   xmlns="http://www.top-tronic.com"
   xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.top-tronic.com/ joe_control.xsd">
     <PRODUCTS>
         <TOTALCOUNTER Code="00" Name="Total Products" Text="29" PosCSV="1"/>
         <PRODUCT Code="02" Name="Espresso" Text="9" P_Kind="C" DoubleProduct="false" PictureIdle="espresso_1.png" PictureProgress="espresso_1_" PieChart="C" PosIdle="2" PosRondel="2" PosCSV="3" ProductSettings="true" Active="true">
-            <PRESELECTION double="31" powder="false" lightbrew="true" coldbrew="true" sweetfoam="false"/>
-            <GRINDER_FREENESS Text="388" Argument="F17" Default="02">
-                <ITEM Name="1" Value="01" Text="402"/>
-                <ITEM Name="2" Value="02" Text="403"/>
-            </GRINDER_FREENESS>
+            <PRESELECTION double="31" powder="false" lightbrew="true" sweetfoam="false"/>
             <COFFEE_STRENGTH Text="93" Argument="F3" Default="08">
                 <ITEM Name="1" Value="01" Text="272"/>
                 <ITEM Name="2" Value="02" Text="272"/>
@@ -30,11 +26,7 @@
             </TEMPERATURE>
         </PRODUCT>
         <PRODUCT Code="03" Name="Coffee" Text="10" P_Kind="C" DoubleProduct="false" PictureIdle="kaffee_1.png" PictureProgress="kaffee_1_" PieChart="C" PosIdle="3" PosRondel="3" PosCSV="4" ProductSettings="true" Active="true">
-            <PRESELECTION double="36" powder="false" lightbrew="true" coldbrew="true" sweetfoam="false"/>
-            <GRINDER_FREENESS Text="388" Argument="F17" Default="01">
-                <ITEM Name="1" Value="01" Text="402"/>
-                <ITEM Name="2" Value="02" Text="403"/>
-            </GRINDER_FREENESS>
+            <PRESELECTION double="36" powder="false" lightbrew="true" sweetfoam="false"/>
             <COFFEE_STRENGTH Text="93" Argument="F3" Default="05">
                 <ITEM Name="1" Value="01" Text="272"/>
                 <ITEM Name="2" Value="02" Text="272"/>
@@ -55,11 +47,7 @@
             </TEMPERATURE>
         </PRODUCT>
         <PRODUCT Code="2B" Name="Cortado" Text="356" P_Kind="CM" DoubleProduct="false" PictureIdle="cortado_1.png" PictureProgress="cortado_1_" PieChart="M" PosIdle="13" PosRondel="13" PosCSV="14" ProductSettings="false">
-            <PRESELECTION double="00" powder="false" lightbrew="true" coldbrew="true" sweetfoam="true"/>
-            <GRINDER_FREENESS Text="388" Argument="F17" Default="02">
-                <ITEM Name="1" Value="01" Text="402"/>
-                <ITEM Name="2" Value="02" Text="403"/>
-            </GRINDER_FREENESS>
+            <PRESELECTION double="00" powder="false" lightbrew="true" sweetfoam="true"/>
             <COFFEE_STRENGTH Text="93" Argument="F3" Default="08">
                 <ITEM Name="1" Value="01" Text="272"/>
                 <ITEM Name="2" Value="02" Text="272"/>
@@ -72,7 +60,7 @@
                 <ITEM Name="9" Value="09" Text="57"/>
                 <ITEM Name="10" Value="0A" Text="57"/>
             </COFFEE_STRENGTH>
-            <WATER_AMOUNT Text="94" Argument="F4" Value="25" Min="15" Max="80" Step="5" ProgressAdjust="37" PictureProgressFrom="00" PictureProgressTo="06"/>
+            <WATER_AMOUNT Text="94" Argument="F4" Value="45" Min="15" Max="80" Step="5" ProgressAdjust="37" PictureProgressFrom="00" PictureProgressTo="06"/>
             <TEMPERATURE Argument="F7" Text="95" Default="02">
                 <ITEM Name="Low" Value="00" Text="30"/>
                 <ITEM Name="Normal" Value="01" Text="31"/>
@@ -81,11 +69,7 @@
             <MILK_FOAM_AMOUNT Text="96" Argument="F6" Value="3" Min="1" Max="45" Step="1" ProgressAdjust="34" TextUnit="282" PictureProgressFrom="07" PictureProgressTo="10"/>
         </PRODUCT>
         <PRODUCT Code="28" Name="Americano" Text="77" P_Kind="C" DoubleProduct="false" PictureIdle="cafe_barista_1.png" PictureProgress="cafe_barista_1_" PieChart="C" PosIdle="3" PosRondel="3" PosCSV="4" ProductSettings="false">
-            <PRESELECTION double="00" powder="false" lightbrew="false" coldbrew="true" sweetfoam="false"/>
-            <GRINDER_FREENESS Text="388" Argument="F17" Default="01">
-                <ITEM Name="1" Value="01" Text="402"/>
-                <ITEM Name="2" Value="02" Text="403"/>
-            </GRINDER_FREENESS>
+            <PRESELECTION double="00" powder="false" lightbrew="false" sweetfoam="false"/>
             <COFFEE_STRENGTH Text="93" Argument="F3" Default="06">
                 <ITEM Name="1" Value="01" Text="272"/>
                 <ITEM Name="2" Value="02" Text="272"/>
@@ -98,8 +82,8 @@
                 <ITEM Name="9" Value="09" Text="57"/>
                 <ITEM Name="10" Value="0A" Text="57"/>
             </COFFEE_STRENGTH>
-            <WATER_AMOUNT Text="94" Argument="F4" Value="60" Min="25" Max="240" Step="5" ProgressAdjust="3C" PictureProgressFrom="00" PictureProgressTo="10"/>
-            <BYPASS Text="103" Argument="F10" Value="40" Min="0" Max="240" Step="5" ProgressAdjust="41"/>
+            <WATER_AMOUNT Text="94" Argument="F4" Value="70" Min="25" Max="240" Step="5" ProgressAdjust="3C" PictureProgressFrom="00" PictureProgressTo="10"/>
+            <BYPASS Text="103" Argument="F10" Value="50" Min="0" Max="240" Step="5" ProgressAdjust="41"/>
             <TEMPERATURE Argument="F7" Text="95" Default="01">
                 <ITEM Name="Low" Value="00" Text="30"/>
                 <ITEM Name="Normal" Value="01" Text="31"/>
@@ -107,11 +91,7 @@
             </TEMPERATURE>
         </PRODUCT>
         <PRODUCT Code="29" Name="Lungo" Text="408" P_Kind="C" DoubleProduct="false" PictureIdle="lungo_barista_1.png" PictureProgress="lungo_barista_1_" PieChart="C" PosIdle="3" PosRondel="3" PosCSV="4" ProductSettings="true">
-            <PRESELECTION double="00" powder="false" lightbrew="false" coldbrew="true" sweetfoam="false"/>
-            <GRINDER_FREENESS Text="388" Argument="F17" Default="01">
-                <ITEM Name="1" Value="01" Text="402"/>
-                <ITEM Name="2" Value="02" Text="403"/>
-            </GRINDER_FREENESS>
+            <PRESELECTION double="00" powder="false" lightbrew="false" sweetfoam="false"/>
             <COFFEE_STRENGTH Text="93" Argument="F3" Default="07">
                 <ITEM Name="1" Value="01" Text="272"/>
                 <ITEM Name="2" Value="02" Text="272"/>
@@ -133,11 +113,7 @@
             </TEMPERATURE>
         </PRODUCT>
         <PRODUCT Code="04" Name="Cappuccino" Text="11" P_Kind="CM" DoubleProduct="false" PictureIdle="cappuccino_1.png" PictureProgress="cappuccino_1_" PieChart="M" PosIdle="4" PosRondel="4" PosCSV="5" ProductSettings="true" Active="true">
-            <PRESELECTION double="00" powder="false" lightbrew="true" coldbrew="true" sweetfoam="true"/>
-            <GRINDER_FREENESS Text="388" Argument="F17" Default="02">
-                <ITEM Name="1" Value="01" Text="402"/>
-                <ITEM Name="2" Value="02" Text="403"/>
-            </GRINDER_FREENESS>
+            <PRESELECTION double="00" powder="false" lightbrew="true" sweetfoam="true"/>
             <COFFEE_STRENGTH Text="93" Argument="F3" Default="08">
                 <ITEM Name="1" Value="01" Text="272"/>
                 <ITEM Name="2" Value="02" Text="272"/>
@@ -156,14 +132,10 @@
                 <ITEM Name="Normal" Value="01" Text="31"/>
                 <ITEM Name="High" Value="02" Text="32"/>
             </TEMPERATURE>
-            <MILK_FOAM_AMOUNT Text="96" Argument="F6" Value="12" Min="1" Max="45" Step="1" ProgressAdjust="34" TextUnit="282" PictureProgressFrom="00" PictureProgressTo="06"/>
+            <MILK_FOAM_AMOUNT Text="96" Argument="F6" Value="14" Min="1" Max="45" Step="1" ProgressAdjust="34" TextUnit="282" PictureProgressFrom="00" PictureProgressTo="06"/>
         </PRODUCT>
         <PRODUCT Code="07" Name="Latte Macchiato" Text="13" P_Kind="CM" DoubleProduct="false" PictureIdle="latte_macchiato_long_1.png" PictureProgress="latte_macchiato_long_1_" PieChart="M" PosIdle="6" PosRondel="6" PosCSV="7" ProductSettings="true" Active="true">
-            <PRESELECTION double="00" powder="false" lightbrew="true" coldbrew="true" sweetfoam="true"/>
-            <GRINDER_FREENESS Text="388" Argument="F17" Default="02">
-                <ITEM Name="1" Value="01" Text="402"/>
-                <ITEM Name="2" Value="02" Text="403"/>
-            </GRINDER_FREENESS>
+            <PRESELECTION double="00" powder="false" lightbrew="true" sweetfoam="true"/>
             <COFFEE_STRENGTH Text="93" Argument="F3" Default="08">
                 <ITEM Name="1" Value="01" Text="272"/>
                 <ITEM Name="2" Value="02" Text="272"/>
@@ -182,15 +154,11 @@
                 <ITEM Name="Normal" Value="01" Text="31"/>
                 <ITEM Name="High" Value="02" Text="32"/>
             </TEMPERATURE>
-            <MILK_FOAM_AMOUNT Text="96" Argument="F6" Value="20" Min="1" Max="45" Step="1" ProgressAdjust="34" TextUnit="282" PictureProgressFrom="00" PictureProgressTo="19"/>
+            <MILK_FOAM_AMOUNT Text="96" Argument="F6" Value="22" Min="1" Max="45" Step="1" ProgressAdjust="34" TextUnit="282" PictureProgressFrom="00" PictureProgressTo="19"/>
             <MILK_BREAK Text="101" Argument="F11" Value="30" Min="0" Max="60" Step="1" ProgressAdjust="33" TextUnit="282"/>
         </PRODUCT>
         <PRODUCT Code="06" Name="Espresso Macchiato" Text="53" P_Kind="CM" DoubleProduct="false" PictureIdle="espresso_macchiato_1.png" PictureProgress="espresso_macchiato_1_" PieChart="M" PosIdle="5" PosRondel="5" PosCSV="6" ProductSettings="true" Active="true">
-            <PRESELECTION double="00" powder="false" lightbrew="true" coldbrew="true" sweetfoam="true"/>
-            <GRINDER_FREENESS Text="388" Argument="F17" Default="02">
-                <ITEM Name="1" Value="01" Text="402"/>
-                <ITEM Name="2" Value="02" Text="403"/>
-            </GRINDER_FREENESS>
+            <PRESELECTION double="00" powder="false" lightbrew="true" sweetfoam="true"/>
             <COFFEE_STRENGTH Text="93" Argument="F3" Default="08">
                 <ITEM Name="1" Value="01" Text="272"/>
                 <ITEM Name="2" Value="02" Text="272"/>
@@ -212,11 +180,7 @@
             <MILK_FOAM_AMOUNT Text="96" Argument="F6" Value="3" Min="1" Max="45" Step="1" ProgressAdjust="34" TextUnit="282" PictureProgressFrom="00" PictureProgressTo="06"/>
         </PRODUCT>
         <PRODUCT Code="2E" Name="Flat White" Text="24" P_Kind="CM" DoubleProduct="false" PictureIdle="flat_white_1.png" PictureProgress="flat_white_1_" PieChart="M" PosIdle="12" PosRondel="12" PosCSV="13" ProductSettings="true" Active="true">
-            <PRESELECTION double="00" powder="false" lightbrew="true" coldbrew="true" sweetfoam="true"/>
-            <GRINDER_FREENESS Text="388" Argument="F17" Default="01">
-                <ITEM Name="1" Value="01" Text="402"/>
-                <ITEM Name="2" Value="02" Text="403"/>
-            </GRINDER_FREENESS>
+            <PRESELECTION double="00" powder="false" lightbrew="true" sweetfoam="true"/>
             <COFFEE_STRENGTH Text="93" Argument="F3" Default="05">
                 <ITEM Name="1" Value="01" Text="272"/>
                 <ITEM Name="2" Value="02" Text="272"/>
@@ -235,14 +199,10 @@
                 <ITEM Name="Normal" Value="01" Text="31"/>
                 <ITEM Name="High" Value="02" Text="32"/>
             </TEMPERATURE>
-            <MILK_FOAM_AMOUNT Text="96" Argument="F6" Value="12" Min="1" Max="45" Step="1" ProgressAdjust="34" TextUnit="282" PictureProgressFrom="06" PictureProgressTo="15"/>
+            <MILK_FOAM_AMOUNT Text="96" Argument="F6" Value="14" Min="1" Max="45" Step="1" ProgressAdjust="34" TextUnit="282" PictureProgressFrom="06" PictureProgressTo="15"/>
         </PRODUCT>
         <PRODUCT Code="30" Name="Espresso Doppio" Text="150" P_Kind="C" DoubleProduct="false" PictureIdle="espresso_doppio_1.png" PictureProgress="kaffee_1_" PieChart="C" PosIdle="4" PosRondel="4" PosCSV="5" ProductSettings="true" Active="true">
-            <PRESELECTION double="00" powder="false" lightbrew="false" coldbrew="false" sweetfoam="false"/>
-            <GRINDER_FREENESS Text="388" Argument="F17" Default="02">
-                <ITEM Name="1" Value="01" Text="402"/>
-                <ITEM Name="2" Value="02" Text="403"/>
-            </GRINDER_FREENESS>
+            <PRESELECTION double="00" powder="false" lightbrew="false" sweetfoam="false"/>
             <COFFEE_STRENGTH Text="93" Argument="F3" Default="08">
                 <ITEM Name="1" Value="01" Text="272"/>
                 <ITEM Name="2" Value="02" Text="272"/>
@@ -263,11 +223,11 @@
             </TEMPERATURE>
         </PRODUCT>
         <PRODUCT Code="08" Name="Milk Foam" Text="52" P_Kind="M" DoubleProduct="false" PictureIdle="milchschaum_long_1.png" PictureProgress="milchschaum_long_1_" PieChart="M" PosIdle="8" PosRondel="8" PosCSV="9" ProductSettings="true">
-            <PRESELECTION double="00" powder="false" lightbrew="false" coldbrew="false" sweetfoam="true"/>
+            <PRESELECTION double="00" powder="false" lightbrew="false" sweetfoam="true"/>
             <MILK_FOAM_AMOUNT Text="96" Argument="F6" Value="22" Min="1" Max="45" Step="1" ProgressAdjust="34" TextUnit="282" PictureProgressFrom="00" PictureProgressTo="20"/>
         </PRODUCT>
         <PRODUCT Code="0D" Name="Hotwater Portion(normal)" Text="16" P_Kind="T" DoubleProduct="false" PictureIdle="heisswasser_long.png" PictureProgress="heisswasser_long_" PieChart="T" PosIdle="8" PosRondel="8" PosCSV="9" ProductSettings="true" Active="true">
-            <PRESELECTION double="00" powder="false" lightbrew="false" coldbrew="false" sweetfoam="false"/>
+            <PRESELECTION double="00" powder="false" lightbrew="false" sweetfoam="false"/>
             <WATER_AMOUNT Text="94" Argument="F4" Value="220" Min="25" Max="300" Step="5" ProgressAdjust="41" PictureProgressFrom="00" PictureProgressTo="20"/>
             <TEMPERATURE Argument="F7" Text="95" Default="01">
                 <ITEM Name="Low" Value="00" Text="30" />
@@ -275,18 +235,17 @@
                 <ITEM Name="High" Value="02" Text="32"/>
             </TEMPERATURE>
         </PRODUCT>
-        <PRODUCT Code="31" Name="2 Espressi" Text="18" P_Kind="C" DoubleProduct="true" Coffeetimer="true" PictureIdle="espresso_2.png" PictureProgress="espresso_1_" PieChart="C" PosCSV="17" ProductSettings="true" Active="false">
-            <PRESELECTION xtrashot="false" double="00" powder="false" coldbrew="false" lightbrew="false" sweetfoam="false"/>
+        <!-- Double products -->
+        <PRODUCT Code="31" Name="2x Espresso" Text="18" P_Kind="C" DoubleProduct="true" PictureIdle="espresso_2.png" PictureProgress="espresso_2_" PieChart="C" PosCSV="14" ProductSettings="false" Active="false">
+            <PRESELECTION xtrashot="false" double="00" coldbrew="false" />
         </PRODUCT>
-        <PRODUCT Code="36" Name="2 Coffee" Text="19" P_Kind="C" DoubleProduct="true" Coffeetimer="true" PictureIdle="kaffee_2.png" PictureProgress="kaffee_1_" PieChart="C" PosCSV="18" ProductSettings="true" Active="false">
-            <PRESELECTION xtrashot="false" double="00" powder="false" coldbrew="false" lightbrew="false" sweetfoam="false"/>
+        <PRODUCT Code="36" Name="2x Coffee" Text="19" P_Kind="C" DoubleProduct="true" PictureIdle="kaffee_2.png" PictureProgress="kaffee_2_" PieChart="C" PosCSV="15" ProductSettings="false" Active="false">
+            <PRESELECTION xtrashot="false" double="00" coldbrew="false" />
         </PRODUCT>
         <PRODUCT Code="0F" Name="Powderproduct" Text="317" P_Kind="C" PieChart="P" PosCSV="99" Active="false" DoubleProduct="false" PictureIdle="no_image.png" PictureProgress="" PosIdle="0" PosRondel="0" ProductSettings="false"/>
     </PRODUCTS>
     <MULTIPLE_PRESELECTS>
         <COMBINATION lightbrew="true" sweetfoam="true" />
-        <COMBINATION coldbrew="true" sweetfoam="true" />
-        <COMBINATION double="true" sweetfoam="true" />
     </MULTIPLE_PRESELECTS>
     <STATISTIC>
         <BANK Command="@TS:01" Name="Remote Screen"/>
@@ -369,10 +328,10 @@
     <QUALITY_ASSISTANT>
         <!-- replace water pending -->
         <QUALITY Value="80" Name="Change_Water" Title="411" Description="409" Picture="quality_fill_watertank.png" Text="410" Priority="0"/>
-        <!-- Empty tray pending -->
-        <QUALITY Value="40" Name="Empty_Tray" Title="421" Description="423" Picture="quality_empty_tray.png" Priority="1"/>
         <!-- Maintenance pending -->
-        <QUALITY Value="20" Name="Maintenance" Title="418" Description="419" Picture="quality_maintenance.png" Text="420" Priority="2"/>
+        <QUALITY Value="20" Name="Maintenance" Title="418" Description="419" Picture="quality_maintenance.png" Text="420" Priority="1"/>
+        <!-- Empty tray pending -->
+        <QUALITY Value="40" Name="Empty_Tray" Title="421" Description="423" Picture="quality_empty_tray.png" Priority="2"/>
     </QUALITY_ASSISTANT>
     <PROGRESS_STATE_INTAKE>
         <ENJOYSCREEN Value="3E" Name="Enjoy" Title="114" Message="115"/>
@@ -453,13 +412,13 @@
         <STATE Value="FF" Name="P_Mode" Title="106"/>
     </PROGRESS_STATE_INTAKE>
     <PROCESSES>
-        <PROCESS Type="FilterChange" ExecuteCommand="@TG:26" Title="232" Progress="false" PDF_Text="217" PDFURL="www.jura.com/manual-e8v20" Video_Text="218" VideoURL="www.jura.com/yt-e8v20filter" Picture="filter_wechseln.png"/>
-        <PROCESS Type="Cleaning" ExecuteCommand="@TG:24" Title="221" Progress="true" PDF_Text="217" PDFURL="www.jura.com/manual-e8v20" Video_Text="218" VideoURL="www.jura.com/yt-e8v20cleaning" Picture="geraet_reinigen.png"/>
-        <PROCESS Type="Decalc" ExecuteCommand="@TG:25" Title="224" Progress="true" PDF_Text="217" PDFURL="www.jura.com/manual-e8v20" Video_Text="218" VideoURL="www.jura.com/yt-e8v20descale" Picture="entkalkung.png"/>
+        <PROCESS Type="FilterChange" ExecuteCommand="@TG:26" Title="232" Progress="false" PDF_Text="217" PDFURL="www.jura.com/manual-e8ed" Video_Text="218" VideoURL="www.jura.com/yt-e8edfilter" Picture="filter_wechseln.png"/>
+        <PROCESS Type="Cleaning" ExecuteCommand="@TG:24" Title="221" Progress="true" PDF_Text="217" PDFURL="www.jura.com/manual-e8ed" Video_Text="218" VideoURL="www.jura.com/yt-e8edcleaning" Picture="geraet_reinigen.png"/>
+        <PROCESS Type="Decalc" ExecuteCommand="@TG:25" Title="224" Progress="true" PDF_Text="217" PDFURL="www.jura.com/manual-e8ed" Video_Text="218" VideoURL="www.jura.com/yt-e8eddescale" Picture="entkalkung.png"/>
         <PROCESS Type="CappuRinse" ExecuteCommand="@TG:23" Title="237" Progress="true" Picture="milchsystem_spuelung.png"/>
-        <PROCESS Type="CappuClean" ExecuteCommand="@TG:21" Title="238" Progress="true" PDF_Text="217" PDFURL="www.jura.com/manual-e8v20" Video_Text="218" VideoURL="www.jura.com/yt-e8v20milkclean" Picture="milchsystem_reinigung_alarm.png"/>
+        <PROCESS Type="CappuClean" ExecuteCommand="@TG:21" Title="238" Progress="true" PDF_Text="217" PDFURL="www.jura.com/manual-e8ed" Video_Text="218" VideoURL="www.jura.com/yt-e8edmilkclean" Picture="milchsystem_reinigung_alarm.png"/>
     </PROCESSES>
-    <MACHINESETTINGS Productprogramming="false" NumberOfSlotsForProductProgramming="6">
+    <MACHINESETTINGS Productprogramming="true">
         <BANK Name="Setting" Command="@TM:00,FC" CommandArgument="02080913" />
         <SLIDER Name="Hardness" SliderType="StepSlider" Pos="3" P_Argument="02" Text="2" Default="16" Min="1" Max="30" Step="1" TextUnit="5" Mask="FF"/>
         <SLIDER Name="AutoOFF" SliderType="ItemSlider" Pos="2" P_Argument="13" Text="1" Default="1E">
@@ -496,7 +455,6 @@
             <ITEM Name="Ask" Text="415" Value="00"/>
             <ITEM Name="Classic" Text="416" Value="01"/>
             <ITEM Name="Light" Text="417" Value="02"/>
-            <ITEM Name="Cold" Text="424" Value="03"/>
             <ITEM Name="Sweet" Text="394" Value="10"/>
         </COMBOBOX>
         <COMBOBOX Name="Quality Assistant" Pos="8" P_Argument="7E" Read="TM:7E" Text="412" Default="01">
@@ -505,10 +463,10 @@
         </COMBOBOX>
     </MACHINESETTINGS>
     <MAINTENANCEINSTRUCTIONS>
-        <BUTTON Name="FilterChange" Pos="1" Text="58" MessageText="215" Title="216" Type="FilterChange" ProcessButton="" Process="FilterChange" Video_Text="218" VideoURL="www.jura.com/yt-e8v20filter" Shop_Text="219" ShopURL="www.jura.com/joe-filtersmart" Progress="true"/>
-        <BUTTON Name="Cleaning" Pos="2" Text="59" MessageText="220" Title="221" Type="Cleaning" ProcessButton="366" Process="Cleaning" Video_Text="218" VideoURL="www.jura.com/yt-e8v20cleaning" Shop_Text="219" ShopURL="www.jura.com/joe-cleaning" Progress="true"/>
-        <BUTTON Name="CappuClean" Pos="3" Text="61" MessageText="214" Title="238" Type="CappuClean" ProcessButton="61" Process="CappuClean" Video_Text="218" VideoURL="www.jura.com/yt-e8v20milkclean" Shop_Text="219" ShopURL="www.jura.com/joe-milkclean" Progress="false"/>
-        <BUTTON Name="Decalc" Pos="4" Text="63" MessageText="223" Title="222" Type="Decalc" ProcessButton="371" Process="Decalc" Video_Text="218" VideoURL="www.jura.com/yt-e8v20descale" Shop_Text="219" ShopURL="www.jura.com/joe-descale" Progress="true"/>
+        <BUTTON Name="FilterChange" Pos="1" Text="58" MessageText="215" Title="216" Type="FilterChange" ProcessButton="70" Process="FilterChange" Video_Text="218" VideoURL="www.jura.com/yt-e8edfilter" Shop_Text="219" ShopURL="www.jura.com/joe-filtersmart" Progress="true"/>
+        <BUTTON Name="Cleaning" Pos="2" Text="59" MessageText="220" Title="221" Type="Cleaning" ProcessButton="366" Process="Cleaning" Video_Text="218" VideoURL="www.jura.com/yt-e8edcleaning" Shop_Text="219" ShopURL="www.jura.com/joe-cleaning" Progress="true"/>
+        <BUTTON Name="CappuClean" Pos="3" Text="61" MessageText="214" Title="238" Type="CappuClean" ProcessButton="61" Process="CappuClean" Video_Text="218" VideoURL="www.jura.com/yt-e8edmilkclean" Shop_Text="219" ShopURL="www.jura.com/joe-milkclean" Progress="false"/>
+        <BUTTON Name="Decalc" Pos="4" Text="63" MessageText="223" Title="222" Type="Decalc" ProcessButton="371" Process="Decalc" Video_Text="218" VideoURL="www.jura.com/yt-e8eddescale" Shop_Text="219" ShopURL="www.jura.com/joe-descale" Progress="true"/>
         <BUTTON Name="CappuRinse" Pos="5" Text="237" MessageText="452" Title="237" Type="CappuRinse" ProcessButton="60" Process="CappuRinse" Video_Text="218" VideoURL="" Shop_Text="219" ShopURL="" Progress="true"/>
     </MAINTENANCEINSTRUCTIONS>
     <PREDICTIVEMAINTENANCE>
@@ -521,14 +479,13 @@
         <LIFETIME Name="FilterChange" Text="373" MessageText="374" Title="375" Picture="filter_wechseln.png" Shop_Text="219" ShopURL="www.jura.com/joe-filtersmart" ProcessButton="" Process="FilterChange" Video_Text="" VideoURL="" Lifetime="90" DismissCheckbox="377" CancelButton="72" />
     </MAINTENANCELIFETIME>
     <MANUALS>
-        <LINK Name="manual.coffeeMachineManual" URL="www.jura.com/manual-e8ec"/>
+        <LINK Name="manual.coffeeMachineManual" URL="www.jura.com/manual-e8ed"/>
     </MANUALS>
-    <WIFIONBOARDING SkipLeavePmodeStep="false" FirstConnectText="389" WiFi2Support="true" CoffeeTimerGrinderFreenessSetting="false"/>
+    <WIFIONBOARDING SkipLeavePmodeStep="false" FirstConnectText="389" WiFi2Support="true"/>
     <MACHINEMANIFEST>
         <CAPABILITIES IntakeF18="true"/>
         <WORLD Name="none"/>
         <WORLD Name="lightbrew"/>
         <WORLD Name="sweetfoam"/>
-        <WORLD Name="coldbrew"/>
     </MACHINEMANIFEST>
 </JOE>

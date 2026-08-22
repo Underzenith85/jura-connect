@@ -2149,19 +2149,18 @@ Observed across the 89 bundled profiles:
 
 * attribute names: `xtrashot`, `double`, `powder`, `coldbrew`,
   `strongcoldbrew`, `lightbrew`, `sweetfoam`, `fakesweetfoam`,
-  `chocolate`, `XL`, `PModeAdjust`. The last is never `"true"`
+  `chocolate`, `PModeAdjust`. The last is never `"true"`
   anywhere;
 * `double` values: `00` plus the codes `11`–`1D`, `29`, `31`, `36`,
   `38`, `39`, `3B`, `3E`, `3F`. All resolve to a product in the same
-  catalogue **except** EF1143's Espresso Doppio (`0x30` → `0x31`,
-  which that XML never defines);
+  catalogue;
 * `double="00"` is read here as **"no double"**. Jura's comment allows
   it to also mean "double via F18" on new-protocol machines, but every
   bundled XML that writes `00` does so for products that cannot
   sensibly be doubled (milk foam, hot water, pot) — *including*
   `IntakeF18` machines, which also still write real double codes. So
   `00` is not treated as an F18 opt-in;
-* 17 profiles declare `<COMBINATION>` rows; the other 72 allow no
+* 16 profiles declare `<COMBINATION>` rows; the other 73 allow no
   simultaneous preselections at all. Two rows are written with a
   `"false"` attribute (`<COMBINATION powder="false" sweetfoam="true"/>`
   in EF1123) — only the `"true"` attributes are read as members, which

@@ -93,6 +93,35 @@ def test_lookup_by_article_number_finds_s8_eb():
     assert entry.ef_code == "EF1091"
 
 
+def test_current_catalogue_additions_resolve() -> None:
+    assert lookup_by_article_number(15718).ef_code == "EF1119"
+    assert lookup_by_article_number(15830).ef_code == "EF1171"
+    assert lookup_by_article_number(15855).friendly_name == "E10 (INTA)"
+
+
+def test_refreshed_profile_versions_and_settings() -> None:
+    expected = {
+        "EF1106": "4.8",
+        "EF1115": "2.1",
+        "EF1115V2": "1.2",
+        "EF1119": "2.6",
+        "EF1120": "4.1",
+        "EF1123": "3.9",
+        "EF1125": "1.1",
+        "EF1139": "4.2",
+        "EF1143": "1.2",
+        "EF1147": "1.9",
+    }
+    assert {code: load_profile(code).version for code in expected} == expected
+
+    units = load_profile("EF1147").setting_by_name["units"]
+    assert units.p_argument == "08"
+    assert [(item.name, item.value) for item in units.items] == [
+        ("ml", "00"),
+        ("oz", "01"),
+    ]
+
+
 def test_search_by_friendly_name_substring_match():
     rows = search_by_friendly_name("S8 (EB)")
     # 15480 (EF1091) and 15482 (EF1151) are both badged "S8 (EB)".

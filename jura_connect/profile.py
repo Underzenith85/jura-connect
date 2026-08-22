@@ -376,7 +376,7 @@ class SettingsBank:
     All 57 profiles that declare the bank declare exactly this command
     and this argument list; the remaining 32 carry no
     ``<MACHINESETTINGS>`` block at all. The list is boilerplate rather
-    than machine truth — 16 profiles name arguments their own catalogue
+    than machine truth — 15 profiles name arguments their own catalogue
     never declares — so consumers must tolerate a bank argument with no
     matching :class:`SettingDef`.
 
@@ -497,7 +497,6 @@ PRESELECTION_NAMES: tuple[str, ...] = (
     "sweetfoam",
     "fakesweetfoam",
     "chocolate",
-    "xl",
     "pmodeadjust",
 )
 
@@ -575,7 +574,7 @@ PRESELECT_LEGACY_BYTES: dict[str, tuple[int, int]] = {
 # machine generation and is refused rather than silently dropped:
 # sweetfoam / fakesweetfoam / strongcoldbrew on an old-T-protocol
 # machine (J.O.E. shows them and then sends nothing), and
-# fakesweetfoam / chocolate / xl / pmodeadjust on an IntakeF18 one.
+# fakesweetfoam / chocolate / pmodeadjust on an IntakeF18 one.
 
 
 def canonical_preselection(name: str) -> str:
