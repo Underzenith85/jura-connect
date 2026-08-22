@@ -1466,7 +1466,7 @@ class JuraClient:
                 )
             )
         # Bank arguments the catalogue does not declare still carry real
-        # values (16 of the 89 profiles name settings their own
+        # values (15 of the 89 profiles name settings their own
         # <MACHINESETTINGS> block omits); surface them unnamed rather
         # than dropping machine data on the floor.
         for arg, raw in batch_values.items():

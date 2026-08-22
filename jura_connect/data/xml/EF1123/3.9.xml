@@ -549,11 +549,11 @@
         <STATE Value="FF" Name="P_Mode" Title="106" Message="107"/>
     </PROGRESS_STATE_INTAKE>
     <PROCESSES>
-        <PROCESS Type="FilterChange" ExecuteCommand="@TG:26" Title="232" Progress="false" PDF_Text="217" PDFURL="www.jura.com/manual-giga6" Video_Text="218" VideoURL="www.jura.com/yt-giga6filter" Picture="filter_wechseln.png"/>
-        <PROCESS Type="Cleaning" ExecuteCommand="@TG:24" Title="221" Progress="true" PDF_Text="217" PDFURL="www.jura.com/manual-giga6" Video_Text="218" VideoURL="www.jura.com/yt-giga6cleaning" Picture="geraet_reinigen.png"/>
-        <PROCESS Type="Decalc" ExecuteCommand="@TG:25" Title="224" Progress="true" PDF_Text="217" PDFURL="www.jura.com/manual-giga6" Video_Text="218" VideoURL="www.jura.com/yt-giga6descale" Picture="entkalkung.png"/>
-        <PROCESS Type="CappuRinse" ExecuteCommand="@TG:23" Title="237" Progress="true" PDF_Text="217" PDFURL="www.jura.com/manual-giga6" Picture="milchsystem_spuelung.png"/>
-        <PROCESS Type="CappuClean" ExecuteCommand="@TG:21" Title="238" Progress="true" PDF_Text="217" PDFURL="www.jura.com/manual-giga6" Video_Text="218" VideoURL="www.jura.com/yt-giga6milkclean" Picture="milchsystem_reinigung_alarm.png"/>
+        <PROCESS Type="FilterChange" ExecuteCommand="@TG:26" Title="232" Progress="false" PDF_Text="217" PDFURL="https://www.jura.com/manual-s10ea" Video_Text="218" VideoURL="https://www.jura.com/yt-s10eafilter" Picture="filter_wechseln.png"/>
+        <PROCESS Type="Cleaning" ExecuteCommand="@TG:24" Title="221" Progress="true" PDF_Text="217" PDFURL="https://www.jura.com/manual-s10ea" Video_Text="218" VideoURL="https://www.jura.com/yt-s10eacleaning" Picture="geraet_reinigen.png"/>
+        <PROCESS Type="Decalc" ExecuteCommand="@TG:25" Title="224" Progress="true" PDF_Text="217" PDFURL="https://www.jura.com/manual-s10ea" Video_Text="218" VideoURL="https://www.jura.com/yt-s10eadescale" Picture="entkalkung.png"/>
+        <PROCESS Type="CappuRinse" ExecuteCommand="@TG:23" Title="237" Progress="true" PDF_Text="217" PDFURL="https://www.jura.com/manual-s10ea" Picture="milchsystem_spuelung.png"/>
+        <PROCESS Type="CappuClean" ExecuteCommand="@TG:21" Title="238" Progress="true" PDF_Text="217" PDFURL="https://www.jura.com/manual-s10ea" Video_Text="218" VideoURL="https://www.jura.com/yt-s10eamilkclean" Picture="milchsystem_reinigung_alarm.png"/>
     </PROCESSES>
     <MACHINESETTINGS Productprogramming="false">
         <BANK Name="Setting" Command="@TM:00,FC" CommandArgument="02080913"/>
@@ -628,10 +628,10 @@
         </COMBOBOX>
     </MACHINESETTINGS>
     <MAINTENANCEINSTRUCTIONS>
-        <BUTTON Name="FilterChange" Pos="1" Text="58" MessageText="215" Title="216" Type="FilterChange" ProcessButton="376" Process="FilterChange" Video_Text="218" VideoURL="www.jura.com/joe-main" Shop_Text="219" ShopURL="www.jura.com/joe-filtersmart" Progress="true"/>
-        <BUTTON Name="Cleaning" Pos="2" Text="59" MessageText="220" Title="221" Type="Cleaning" ProcessButton="366" Process="Cleaning" Video_Text="218" VideoURL="www.jura.com/joe-main" Shop_Text="219" ShopURL="www.jura.com/joe-cleaning" Progress="true"/>
-        <BUTTON Name="CappuClean" Pos="3" Text="61" MessageText="214" Title="238" Type="CappuClean" ProcessButton="61" Process="CappuClean" Video_Text="218" VideoURL="www.jura.com/joe-main" Shop_Text="219" ShopURL="www.jura.com/joe-milkclean" Progress="false"/>
-        <BUTTON Name="Decalc" Pos="4" Text="63" MessageText="223" Title="222" Type="Decalc" ProcessButton="371" Process="Decalc" Video_Text="218" VideoURL="www.jura.com/joe-main" Shop_Text="219" ShopURL="www.jura.com/joe-descale" Progress="true"/>
+        <BUTTON Name="FilterChange" Pos="1" Text="58" MessageText="215" Title="216" Type="FilterChange" ProcessButton="376" Process="FilterChange" Video_Text="218" VideoURL="https://www.jura.com/yt-s10eafilter" Shop_Text="219" ShopURL="www.jura.com/joe-filtersmart" Progress="true"/>
+        <BUTTON Name="Cleaning" Pos="2" Text="59" MessageText="220" Title="221" Type="Cleaning" ProcessButton="366" Process="Cleaning" Video_Text="218" VideoURL="https://www.jura.com/yt-s10eacleaning" Shop_Text="219" ShopURL="www.jura.com/joe-cleaning" Progress="true"/>
+        <BUTTON Name="CappuClean" Pos="3" Text="61" MessageText="214" Title="238" Type="CappuClean" ProcessButton="61" Process="CappuClean" Video_Text="218" VideoURL="https://www.jura.com/yt-s10eamilkclean" Shop_Text="219" ShopURL="www.jura.com/joe-milkclean" Progress="false"/>
+        <BUTTON Name="Decalc" Pos="4" Text="63" MessageText="223" Title="222" Type="Decalc" ProcessButton="371" Process="Decalc" Video_Text="218" VideoURL="https://www.jura.com/yt-s10eadescale" Shop_Text="219" ShopURL="www.jura.com/joe-descale" Progress="true"/>
         <BUTTON Name="CappuRinse" Pos="5" Text="60" MessageText="212" Title="237" Type="CappuRinse" ProcessButton="60" Process="CappuRinse" Video_Text="218" VideoURL="" Shop_Text="219" ShopURL="" Progress="true"/>
     </MAINTENANCEINSTRUCTIONS>
     <PREDICTIVEMAINTENANCE>
@@ -645,7 +645,7 @@
     </MAINTENANCELIFETIME>
     <MANUALS>
         <!--todo: change manual link-->
-        <LINK Name="manual.coffeeMachineManual" URL="www.jura.com/manual-e8v18"/>
+        <LINK Name="manual.coffeeMachineManual" URL="https://www.jura.com/manual-s10ea"/>
     </MANUALS>
     <WIFIONBOARDING SkipLeavePmodeStep="false" FirstConnectText="389" WiFi2Support="true"/>
     <MACHINEMANIFEST>

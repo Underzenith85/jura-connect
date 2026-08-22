@@ -2,7 +2,7 @@
 <JOE Version="2" Group="EF_MASTER" dated="02.06.2026" xmlns="http://www.top-tronic.com" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.top-tronic.com/ joe_control.xsd">
     <!-- Only Products defined in the PRODUCTS list are displayed in the App / Statistics / Exported CSV File. If a Product is not defined, it will also not show up in the statistics! -->
     <PRODUCTS>
-        <!--todo when creating a new xml: 
+        <!--todo when creating a new xml:
 		-check products,
 		-change parameter PosIdle/PosRondel/PosCSV,
 		-check parameter ProductSettings,
@@ -167,7 +167,7 @@
         <!-- always last entry-->
         <PRODUCT Code="0F" Name="Powderproduct" Text="317" P_Kind="P" PieChart="P" PosCSV="99" Active="false" DoubleProduct="false" PictureIdle="no_image.png" PictureProgress="" PosIdle="0" PosRondel="0" ProductSettings="false"/>
     </PRODUCTS>
-    <!-- 
+    <!--
     Used to define the allowed Combinations of Preselects.
     more than two combinations can be defined per row.
     Here i.E. we could write:
@@ -201,9 +201,9 @@
         <!-- Same as Remote Screen Command but for unlocking the Coffee Machine. Not used in Apps (-> TS:00 hardcoded) -->
         <BANK Command="@TS:00" Name="Release Keys"/>
     </STATISTIC>
-    <!-- 
-    Alerts displayed in the app. Only if defined here and reported by the Coffee Machine, the Alert is displayed. 
-    
+    <!--
+    Alerts displayed in the app. Only if defined here and reported by the Coffee Machine, the Alert is displayed.
+
     Definitions:
     Bit: The Bit representing corresponding Alert
     Name: Used for identifying the Alert in the XML File

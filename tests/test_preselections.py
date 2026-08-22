@@ -40,12 +40,6 @@ from jura_connect.profile import (
     load_profile,
 )
 
-# The one bundled XML that breaks Jura's own rule ("if the double
-# contains a Product Code other than 00, the Product should exist in
-# this List of Products too"): EF1143's Espresso Doppio (0x30) points at
-# a double 0x31 that its own catalogue does not define.
-_DANGLING_DOUBLE = {("EF1143", 0x30, 0x31)}
-
 
 def _paired(sim, code: str | None = None) -> JuraClient:
     host, port = sim.address
@@ -166,16 +160,15 @@ def test_all_profiles_preselection_attributes_are_documented() -> None:
     # PModeAdjust is declared but never actually enabled anywhere, so it
     # never lands in a product's supported set.
     assert "pmodeadjust" not in seen_true
-    assert dangling == _DANGLING_DOUBLE
+    assert dangling == set()
 
 
 def test_dangling_double_is_refused_not_crashed() -> None:
     """A double code with no matching product must fail loudly at plan
     time, not produce a blob for a product the machine lacks.
 
-    No bundled old-T-protocol XML has that defect (EF1143 does, but it
-    is an IntakeF18 machine and never looks the code up), so the profile
-    here is assembled from the real dataclasses.
+    No bundled XML has that defect, so the profile here is assembled
+    from the real dataclasses.
     """
     from jura_connect.profile import MachineProfile, ProductDef
 
@@ -197,14 +190,15 @@ def test_dangling_double_is_refused_not_crashed() -> None:
     with pytest.raises(ValueError, match="no such product"):
         prof.plan_preselections(espresso, ["double"])
 
-    # EF1143 is the one bundled XML with a dangling double. It is an
-    # IntakeF18 machine, so the code is never dereferenced and the
-    # double is sent as a mask bit instead.
-    real = load_profile("EF1143")
-    doppio = real.product_by_code[0x30]
-    assert doppio.double_code == 0x31
-    assert 0x31 not in real.product_by_code
-    assert real.plan_preselections(doppio, ["double"]).mask == 0x40
+
+def test_ef1143_preselections_match_current_profile() -> None:
+    prof = load_profile("EF1143")
+    assert prof.version == "1.2"
+    assert "xl" not in prof.product_by_code[0x07].preselections
+    assert "xl" not in prof.product_by_code[0x29].preselections
+    assert "double" not in prof.product_by_code[0x30].preselections
+    assert prof.product_by_code[0x30].double_code is None
+    assert prof.preselect_combinations == ()
 
 
 def test_capability_parsing_covers_every_manifest_machine() -> None:
